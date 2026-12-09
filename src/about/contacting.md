@@ -51,9 +51,10 @@ about something in the following section.
       Mall](https://www.youtube.com/watch?v=EiZhdpLXZ8Q).
 * **Website design consulting / SEO / advertising contracts**
     * If you have a suggestion for my website, you can [send a pull
-      request](https://github.com/raxod502/intuitive-explanations).
+      request](https://github.com/radian-software/intuitive-explanations).
       Otherwise, please don't bother. My readers are human beings, not
-      units of attention to be bought and sold.
+      units of attention to be bought and sold. And yes, I do report
+      your messages as spam to help prevent you from reaching others.
 
 Also, [don't use AI to write your email](https://claytonwramsey.com/blog/prompt/).
 Even if it's ["just for editing"](https://zanlib.dev/blog/reliable-signals-of-honest-intent/).

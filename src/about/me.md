@@ -104,11 +104,18 @@ abuses to people and society, and I feel it's important to reduce the
 de-facto monopoly power they exercise at the expense of consumer
 rights and human decency. Given that the network effects of closed
 chat networks are one very effective way that these companies maintain
-their power, I feel that my work at Beeper to make those networks
+their power, I felt that my work at Beeper to make those networks
 interoperable by means of open-source [Matrix](https://matrix.org/)
-bridges (that people can run themselves if they wish) is a specific
-way I can contribute to positive social change and that I can give
+bridges (that people can run themselves if they wish) was a specific
+way I could contribute to positive social change and that I could give
 people more power against the corporations that want to abuse them.
+
+Unfortunately, changes in direction moved Beeper out of alignment with
+my values, and I left in 2026. I am currently considering a broad
+range of future career options that would let me use and develop
+professional skills to help others and improve the world *for the
+people who need it most*. If you have ideas, please [reach
+out](contacting)!
 
 ## Personal background
 
@@ -403,35 +410,34 @@ short list.
 
 ### Other devices
 
-* Phone: For now, [GrapheneOS](https://grapheneos.org/) compiled from
-  source on the [Google Pixel
-  6a](https://en.wikipedia.org/wiki/Pixel_6a), with
-  [KernelSU](https://kernelsu.org/), [LSPosed](https://lsposed.org/),
-  and [ReVanced](https://revanced.app/) modification frameworks. Apps
-  installed from [F-Droid](https://f-droid.org/en/) or [Aurora
-  Store](https://auroraoss.com/). Automation using
+* Phone: [/e/OS](https://e.foundation/e-os/) on (for now the [Google
+  Pixel 6a](https://en.wikipedia.org/wiki/Pixel_6a), perhaps in future
+  the [Fairphone](https://en.wikipedia.org/wiki/Fairphone)) with
+  [Magisk](https://github.com/topjohnwu/Magisk) and
+  [ReVanced](https://revanced.app/) modification frameworks. Apps
+  installed via [/e/OS App
+  Lounge](https://doc.e.foundation/os/apps/app-lounge/), from
+  [F-Droid](https://f-droid.org/en/) where possible. Automation using
   [Tasker](https://tasker.joaoapps.com/) and
   [AutoNotification](https://joaoapps.com/autonotification/). Google
-  services either
-  [sandboxed](https://grapheneos.org/usage#sandboxed-google-play) or
-  via [microG](https://en.wikipedia.org/wiki/MicroG); push
-  notifications via [ntfy](https://ntfy.sh/). Keyboard from
-  [FUTO](https://keyboard.futo.org/). In the future,
-  [/e/OS](https://e.foundation/e-os/) on the
-  [Fairphone](https://en.wikipedia.org/wiki/Fairphone). Only apps that
-  have a really good reason to have to be apps physically installed on
-  my phone are supported; anything else I either use via web browser
-  or run in the Android emulator (GrapheneOS build) on desktop.
+  services via built-in /e/OS
+  [microG](https://en.wikipedia.org/wiki/MicroG); push notifications
+  via built-in /e/OS [ntfy](https://ntfy.sh/). Keyboard from
+  [FUTO](https://keyboard.futo.org/). Only apps that have a really
+  good reason to have to be apps physically installed on my phone are
+  supported; anything else I either use via web browser or run as
+  once-offs on burner phones.
 * Server hosting: [PikaPods](https://www.pikapods.com/) for
   off-the-shelf open-source applications;
   [Hetzner](https://www.hetzner.com/) for most ad-hoc physical
-  servers; [Railway](https://railway.com/) for mostly-idle custom
-  applications and some cron jobs (with [Sleeping
+  servers; self-hosted [Coolify](https://coolify.io/) on Hetzner for
+  mostly-idle custom applications and some cron jobs (with [Sleeping
   Beauty](https://github.com/radian-software/sleeping-beauty) to
-  minimize billing); [Fly.io](https://fly.io/) for anything beefier or
-  with durability requirements; Amazon EC2 for my Minecraft server
-  hosting, to take advantage of cheap billing for stopped instances,
-  but with a project in the works to move that hosting elsewhere.
+  minimize resource utilization); [Fly.io](https://fly.io/) for
+  anything beefier or with durability requirements; Amazon EC2 for my
+  Minecraft server hosting, to take advantage of cheap billing for
+  stopped instances, but with a project in the works to move that
+  hosting elsewhere.
 * Application monitoring: Self-hosted [Uptime
   Kuma](https://uptime.kuma.pet/) for uptime monitoring,
   [Netdata Cloud](https://www.netdata.cloud/) for server metrics,
