@@ -551,6 +551,10 @@ may want to start with:
 * [Adobe File Downloader] (Summer 2026): Extract and synchronize files
   from Adobe's terrible "Your files" web interface, which doesn't
   provide a download option.
+* [Bandsoutoftown] (Winter 2026): Send reliable notifications for
+  upcoming concerts listed on [Bandsintown], which has the data
+  available but for some reason is unable to correctly send emails as
+  advertised.
 
 ## System administration
 
@@ -736,6 +740,8 @@ may want to start with:
 [aur]: https://wiki.archlinux.org/title/Arch_User_Repository
 [aws]: https://en.wikipedia.org/wiki/Amazon_Web_Services
 [backup-manager]: https://github.com/radian-software/backup-manager
+[bandsintown]: https://en.wikipedia.org/wiki/Bandsintown
+[bandsoutoftown]: https://github.com/radian-software/bandsoutoftown
 [ben]: https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/d25680c2-9f7f-4828-bb97-f6e882240eca/content
 [bhs]: https://boh.bvsd.org/
 [big-o reminders]: https://github.com/radian-software/big-o-reminders
