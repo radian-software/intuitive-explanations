@@ -53,6 +53,10 @@ examples of my publicly available work and writing for your
 evaluation. It is my hope that this will be more convincing than a
 resume to the kind of people with whom I prefer to work.
 
+Hopefully it goes without saying, but none of this work is
+LLM-generated, and it all reflects my actual human skills. (See my
+section on values below.)
+
 * Understanding the nuances of computer networking; documenting and
   communicating about issues in an organized way:
     * <https://forum.openwrt.org/t/ipv6-routing-does-not-work-on-lan-but-does-work-from-router/192472>
